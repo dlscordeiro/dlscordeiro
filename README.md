@@ -1,4 +1,4 @@
-# Hi, I'm a Software Developer 👋
+# Hi, I'm a Software Engineer 👋
 
 Software Engineering enthusiast and Full Stack Developer, currently pursuing a Bachelor's degree in Interdisciplinary Science and Technology at the **Federal University of Maranhão (UFMA), Brazil**.
 
