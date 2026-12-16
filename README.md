@@ -173,7 +173,7 @@ Relevant coursework:
 
 ## Connect With Me
 
-- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/david-lucas-8334292ab)
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/david-lucas-8334292ab)
 
 ---
 
