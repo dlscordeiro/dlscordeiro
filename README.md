@@ -173,9 +173,7 @@ Relevant coursework:
 
 ## Connect With Me
 
-- GitHub: [Your GitHub](https://github.com/YOUR-USERNAME)
-- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE/)
-- Email: YOUR-EMAIL
+- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/david-lucas-8334292ab)
 
 ---
 
